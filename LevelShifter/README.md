@@ -6,7 +6,7 @@ The layouts use Cadence's gpdk045 (45 nm) library.
 
 ## My part
 
-I did the Circuit 1 part.
+I did Circuit 1: its schematic, simulation, layout, DRC and LVS.
 
 ## The three circuits
 
